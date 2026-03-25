@@ -13,9 +13,9 @@ ANSATZ_TYPES = ["hea", "strongly_entangling"]
 IMAGE_SIZE = 32
 
 # Training hyperparameters
-BATCH_SIZE = 16
+BATCH_SIZE = 32
 LEARNING_RATE = 1e-3
-EPOCHS = 30
+EPOCHS = 15
 
 # Dataset paths
 KODAK_PATH = "data/kodak/"
